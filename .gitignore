@@ -1,0 +1,91 @@
+## ==========================================
+## Visual Studio & .NET Build Outputs
+## ==========================================
+[Bb]in/
+[Oo]bj/
+out/
+[LGs]og/
+[Lgs]ogs/
+
+# User-specific files and settings
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+
+# Visual Studio cache & temporary files
+.vs/
+.idea/
+.vscode/
+*.vsix
+*.cache
+
+# Build results and test logs
+[Tt]est[Rr]esult*/
+[Bb]uild[Lg]og.*
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.pdb
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tls
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*.vsscc
+.builds
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+
+## ==========================================
+## Media Files 
+## ==========================================
+
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.ico
+*.webp
+*.svg
+*.tiff
+*.tif
+*.psd
+*.ai
+
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+*.m4v
+
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.aac
+*.m4a
+
+# !/src/MyProject/wwwroot/favicon.ico
+# !/src/MyProject/Assets/logo.png
