@@ -87,5 +87,3 @@ out/
 *.aac
 *.m4a
 
-# !/src/MyProject/wwwroot/favicon.ico
-# !/src/MyProject/Assets/logo.png
